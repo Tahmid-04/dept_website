@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni - Smart Computing Dept.</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link to your external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header Section (Identical to index.html) -->
+    <header class="header-bg text-white shadow-lg relative">
+        <nav class="container mx-auto p-4 flex justify-between items-center">
+            
+            <!-- Brand/Title - Links to homepage -->
+            <a href="index.html" class="text-2xl font-bold">Smart Computing Dept.</a>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden block text-white focus:outline-none rounded-lg p-1 hover:bg-blue-800 transition-colors">
+                <!-- Hamburger Icon -->
+                <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+                <!-- Close (X) Icon -->
+                <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+
+            <!-- Navigation Menu (Identical to index.html) -->
+            <ul id="menu" class="
+                /* Mobile styles (hidden by default) */
+                hidden absolute top-full left-0 w-full bg-inherit flex-col space-y-3 p-4 shadow-lg rounded-b-lg
+                
+                /* Desktop styles */
+                md:flex md:relative md:top-auto md:left-auto md:w-auto md:bg-transparent md:flex-row md:space-y-0 md:space-x-5 md:shadow-none md:rounded-b-none
+            ">
+                <li><a href="about.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">About</a></li>
+                <li><a href="activities.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Activities</a></li>
+                <li><a href="curriculum.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Curriculum</a></li>
+                <li><a href="projects.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Projects</a></li>
+                <li><a href="labs.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Labs</a></li>
+                <li><a href="research.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Research</a></li>
+                <li><a href="alumni.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Alumni</a></li>
+                <li><a href="photobook.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Photobook</a></li>
+                <li><a href="contact.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container mx-auto p-6">
+        
+        <!-- Main content block -->
+        <div class="bg-white p-8 rounded-lg shadow-md max-w-6xl mx-auto">
+            
+            <!-- Page Title -->
+            <h1 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-3">Our Alumni Network</h1>
+            <p class="text-gray-600 leading-relaxed mb-8">
+                We are incredibly proud of our graduates who are making a significant impact in industry, academia, and research all over the globe. Our alumni network is a testament to the strong foundation and innovative spirit fostered within our department.
+            </p>
+
+            <!-- Alumni Spotlight Section -->
+            <section>
+                <h2 class="text-2xl font-semibold text-gray-700 mb-6">Alumni Spotlight</h2>
+                
+                <!-- Spotlight Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                    <!-- Alumni 1 -->
+                    <div class="bg-gray-50 rounded-lg shadow border border-gray-200 overflow-hidden">
+                        <img src="https://placehold.co/600x400/003B73/FFFFFF?text=Alumni+Photo" alt="Photo of Jane Doe" class="w-full h-56 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-lg font-bold text-gray-800">Jane Doe</h3>
+                            <p class="text-sm text-blue-700 font-medium">Senior AI Engineer at Google</p>
+                            <p class="text-xs text-gray-500">Class of 2021</p>
+                            <p class="text-sm text-gray-600 mt-2 italic">
+                                "The
+                                hands-on projects and mentorship from the faculty were invaluable in preparing me for my career."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Alumni 2 -->
+                    <div class="bg-gray-50 rounded-lg shadow border border-gray-200 overflow-hidden">
+                        <img src="https://placehold.co/600x400/1D4ED8/FFFFFF?text=Alumni+Photo" alt="Photo of Raj Patel" class="w-full h-56 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-lg font-bold text-gray-800">Raj Patel</h3>
+                            <p class="text-sm text-blue-700 font-medium">Cybersecurity Analyst at Microsoft</p>
+                            <p class="text-xs text-gray-500">Class of 2022</p>
+                            <p class="text-sm text-gray-600 mt-2 italic">
+                                "The
+                                cybersecurity lab gave me a safe environment to explore and master the skills I use every day."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Alumni 3 -->
+                    <div class="bg-gray-50 rounded-lg shadow border border-gray-200 overflow-hidden">
+                        <img src="https://placehold.co/600x400/10B981/FFFFFF?text=Alumni+Photo" alt="Photo of Emily Chen" class="w-full h-56 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-lg font-bold text-gray-800">Emily Chen</h3>
+                            <p class="text-sm text-blue-700 font-medium">Ph.D. Candidate at Stanford University</p>
+                            <p class="text-xs text-gray-500">Class of 2020</p>
+                            <p class="text-sm text-gray-600 mt-2 italic">
+                                "My
+                                undergraduate research experience here ignited my passion for discovery and led me to pursue a Ph.D."
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Stay Connected Section -->
+            <section class="mt-12 bg-gray-100 p-6 rounded-lg">
+                <h2 class="text-2xl font-semibold text-gray-700 mb-4">Stay Connected</h2>
+                <p class="text-gray-600 mb-4">
+                    Are you an alumnus of the Smart Computing Department? We want to hear from you and help you stay connected with your fellow graduates and current students.
+                </p>
+                <ul class="list-disc list-inside text-blue-600 space-y-2">
+                    <li><a href="#" class="hover:underline">Update your contact information</a></li>
+                    <li><a href="#" class="hover:underline">Join our official LinkedIn Alumni Group</a></li>
+                    <li><a href="#" class="hover:underline">Learn about mentoring current students</a></li>
+                </ul>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer Section (Identical to index.html) -->
+    <footer class="header-bg text-white py-6 mt-12">
+        <div class="container mx-auto text-center">
+            <!-- Copyright line -->
+            <p class="text-sm">&copy; 2025 Smart Computing Department. All rights reserved.</p>
+            <!-- Tagline -->
+            <p class="text-xs text-gray-200 mt-1">Innovating for a Smarter Future.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for mobile menu toggle (Identical to index.html) -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        menuBtn.addEventListener('click', () => {
+            // Toggle the 'hidden' class on the menu
+            menu.classList.toggle('hidden');
+            
+            // Toggle the visibility of the open/close icons
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

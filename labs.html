@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratories - Smart Computing Dept.</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link to your external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header Section (Identical to index.html) -->
+    <header class="header-bg text-white shadow-lg relative">
+        <nav class="container mx-auto p-4 flex justify-between items-center">
+            
+            <!-- Brand/Title - Links to homepage -->
+            <a href="index.html" class="text-2xl font-bold">Smart Computing Dept.</a>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden block text-white focus:outline-none rounded-lg p-1 hover:bg-blue-800 transition-colors">
+                <!-- Hamburger Icon -->
+                <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+                <!-- Close (X) Icon -->
+                <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+
+            <!-- Navigation Menu (Identical to index.html) -->
+            <ul id="menu" class="
+                /* Mobile styles (hidden by default) */
+                hidden absolute top-full left-0 w-full bg-inherit flex-col space-y-3 p-4 shadow-lg rounded-b-lg
+                
+                /* Desktop styles */
+                md:flex md:relative md:top-auto md:left-auto md:w-auto md:bg-transparent md:flex-row md:space-y-0 md:space-x-5 md:shadow-none md:rounded-b-none
+            ">
+                <li><a href="about.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">About</a></li>
+                <li><a href="activities.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Activities</a></li>
+                <li><a href="curriculum.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Curriculum</a></li>
+                <li><a href="projects.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Projects</a></li>
+                <li><a href="labs.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Labs</a></li>
+                <li><a href="research.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Research</a></li>
+                <li><a href="alumni.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Alumni</a></li>
+                <li><a href="photobook.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Photobook</a></li>
+                <li><a href="contact.html" class="block md:inline-block px-2 py-1 rounded-md hover:text-gray-300 hover:bg-blue-800 md:hover:bg-transparent transition-colors">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container mx-auto p-6">
+        
+        <!-- Main content block -->
+        <div class="bg-white p-8 rounded-lg shadow-md max-w-5xl mx-auto">
+            
+            <!-- Page Title -->
+            <h1 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-3">Our Laboratories</h1>
+            <p class="text-gray-600 leading-relaxed mb-8">
+                Our department is equipped with state-of-the-art laboratories to provide students with hands-on experience and support advanced research. Each lab is tailored to a specific field of smart computing.
+            </p>
+
+            <!-- Lab 1: AI & Robotics Lab -->
+            <section class="mb-10">
+                <h2 class="text-2xl font-semibold text-gray-700 mb-4">1. AI & Robotics Lab</h2>
+                <div class="flex flex-col md:flex-row gap-6">
+                    <!-- Image -->
+                    <img src="https://placehold.co/600x400/003B73/FFFFFF?text=AI+Lab" alt="AI & Robotics Lab" class="w-full md:w-1/2 h-64 object-cover rounded-lg shadow">
+                    <!-- Content -->
+                    <div class="md:w-1/2">
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            This lab is the hub for innovation in artificial intelligence and autonomous systems. Students get to work with humanoid robots, drones, and high-performance computing clusters to build and test intelligent models.
+                        </p>
+                        <h4 class="font-semibold text-gray-700 mb-2">Key Equipment:</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-1">
+                            <li>NVIDIA DGX Workstations (for Deep Learning)</li>
+                            <li>NAO Humanoid Robots</li>
+                            <li>DJI Tello Drones</li>
+                            <li>3D Printers and Prototyping Tools</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lab 2: Cybersecurity & IoT Lab -->
+            <section class="mb-10">
+                <h2 class="text-2xl font-semibold text-gray-700 mb-4">2. Cybersecurity & IoT Lab</h2>
+                <div class="flex flex-col md:flex-row-reverse gap-6">
+                    <!-- Image -->
+                    <img src="https://placehold.co/600x400/EF4444/FFFFFF?text=Cybersecurity+Lab" alt="Cybersecurity & IoT Lab" class="w-full md:w-1/2 h-64 object-cover rounded-lg shadow">
+                    <!-- Content -->
+                    <div class="md:w-1/2">
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Dedicated to digital defense and the Internet of Things, this lab provides a sandboxed environment for students to practice ethical hacking, digital forensics, and securing IoT networks.
+                        </p>
+                        <h4 class="font-semibold text-gray-700 mb-2">Key Equipment:</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-1">
+                            <li>Isolated Network for Penetration Testing</li>
+                            <li>Digital Forensics Workstations (with EnCase, FTK)</li>
+                            <li>Raspberry Pi and Arduino Kits</li>
+                            <li>Various IoT sensors and smart devices</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lab 3: Data Science & Big Data Lab -->
+            <section>
+                <h2 class="text-2xl font-semibold text-gray-700 mb-4">3. Data Science & Big Data Lab</h2>
+                <div class="flex flex-col md:flex-row gap-6">
+                    <!-- Image -->
+                    <img src="https://placehold.co/600x400/10B981/FFFFFF?text=Data+Science+Lab" alt="Data Science & Big Data Lab" class="w-full md:w-1/2 h-64 object-cover rounded-lg shadow">
+                    <!-- Content -->
+                    <div class="md:w-1/2">
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            This lab is powered by a high-capacity server cluster designed for processing and analyzing massive datasets. Students learn to use industry-standard tools for data mining, visualization, and machine learning.
+                        </p>
+                        <h4 class="font-semibold text-gray-700 mb-2">Key Equipment:</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-1">
+                            <li>Hadoop & Spark Cluster</li>
+                            <li>High-Performance Servers</li>
+                            <li>Tableau & Power BI Visualization Stations</li>
+                            <li>Access to cloud computing platforms (AWS, Azure)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer Section (Identical to index.html) -->
+    <footer class="header-bg text-white py-6 mt-12">
+        <div class="container mx-auto text-center">
+            <!-- Copyright line -->
+            <p class="text-sm">&copy; 2025 Smart Computing Department. All rights reserved.</p>
+            <!-- Tagline -->
+            <p class="text-xs text-gray-200 mt-1">Innovating for a Smarter Future.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for mobile menu toggle (Identical to index.html) -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        menuBtn.addEventListener('click', () => {
+            // Toggle the 'hidden' class on the menu
+            menu.classList.toggle('hidden');
+            
+            // Toggle the visibility of the open/close icons
+            iconOpen.classList.toggle('hidden');
+            VerticaliconClose.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

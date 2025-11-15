@@ -1,0 +1,19 @@
+/* Apply Inter font as the default */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Custom background for header and footer */
+.header-bg {
+    /* background-color: #003B73; */
+    /* Added a subtle gradient to make it look "shinier" */
+    background-image: linear-gradient(to bottom, #004A8F, #003B73);
+}
+
+/* We don't need many custom styles for the layout
+   because Tailwind's grid and responsive classes
+   are handling it.
+   
+   The styling for the content boxes (white background, padding, etc.)
+   is already applied via Tailwind classes in the HTML file.
+*/
